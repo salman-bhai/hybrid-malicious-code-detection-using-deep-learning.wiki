@@ -1,11 +1,11 @@
 # Hybrid Malicious Code Detection using Deep Learning wiki
 
 ## Index
-1. Project overview
-2. Technical Approach
-3. Milestones and Deliverables
+1. [Project Overview and Technical Details](Project-Overview-Technical-Details)
+2. Milestones and Deliverables
     - Phase 1
     - Phase 2
+    - Phase 3
     - Weekly plan
         - Initial Project Planning (Jan 1 - Jan 21)
         - Week - 1 (Jan 22 - Jan 28)
@@ -27,10 +27,11 @@
         - Week - 7 (March 5 - March 11)
         - Week - 8 (March 12 - March 18)
         - Week - 9 (March 19 - March 26)
-4. Project Summary
+3. Project Summary
     - Deliverables
         - Link to Phase 1 tasks
         - Link to Phase 2 tasks
+        - Link to Phase 3 tasks
         - Final project code
     - Commit History
         - Future Enhancements

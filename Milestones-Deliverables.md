@@ -2,13 +2,19 @@
 
 The entire project period is divided into 3 phases. The deliverable at the end of each phase is as mentioned below :
 
-## Phase 1 (Week 1-4)
+## Phase 1 (Week 1-3)
 
 * 
 * 
 * 
 
-## Phase 2 (Week 5-8)
+## Phase 2 (Week 4-6)
+
+* 
+* 
+* 
+
+## Phase 3 (Week 7-8)
 
 * 
 * 
