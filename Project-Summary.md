@@ -16,7 +16,7 @@ As a part of this phase, I have implemented a Deep Belief Network using a Deep B
 
 Version Phase 3: [Module 3]
 
-As a part of this phase, I have implemented ....
+As a part of this phase, I have implemented a full complete application which can be deployed and used to get suggest if the given code is Malicious or not. The code has been written in Python and a Flask Application has hence been used for the same.
 
 ## Final project code
 
